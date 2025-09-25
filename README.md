@@ -31,12 +31,12 @@ DB_PASSWORD=your_password
 
 ### 4. 產生應用程式金鑰
 ```bash
-php artisan key:generate
+php ./artisan key:generate
 ```
 
 ### 5. 執行資料庫遷移
 ```bash
-php artisan migrate
+php ./artisan migrate
 ```
 
 ### 6. 編譯前端資源
