@@ -20,6 +20,7 @@ Route::get('/qiushawa', function () {
 
 // kuanyu
 Route::get('/kuanyu', function () {
+    
     return Inertia::render('Kuanyu');
 })->name('kuanyu');
 
